@@ -1,0 +1,41 @@
+@import "../mmmmm.css";
+
+.header 
+{
+    display: flex;
+}
+
+.header_2
+{
+    flex: 200px 0 0;
+    background-color: aqua;
+}
+
+.header_2 ul 
+{
+    background-color: bisque;
+    padding: 10px 10px 10px 40px;
+    box-sizing: border-box;
+}
+
+.header_3
+ {
+    background-color: darkgray;
+}
+
+.content
+ {
+    flex: 1 1 auto;
+    padding-bottom: 50px;
+}
+
+.footer 
+{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 50px;
+    width: 100%;
+    background-color: limegreen;
+    text-align: center;
+}
